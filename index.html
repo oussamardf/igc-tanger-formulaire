@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IGC Immigration Tanger – Demande</title>
+<meta name="claude:search" content="Formulaire de demande en ligne pour une agence d'accompagnement aux visas et aux études à l'étranger. Le client renseigne son projet de voyage, sa situation et ses antécédents de visa, puis envoie sa demande par WhatsApp. Page bleu marine et or, en français et en arabe.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800&family=Noto+Kufi+Arabic:wght@400;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f6fb,#0b1430);--card:light-dark(#fff,#13204a);--ink:light-dark(#0d1a3f,#eef2ff);--mute:light-dark(#55627f,#a9b5d6);--navy:#0d2a6e;--gold:#e8b434;--line:light-dark(#d9dfec,#2a3a6e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Montserrat,system-ui,sans-serif;overflow-x:clip}
+[dir=rtl] body,[dir=rtl] input,[dir=rtl] select,[dir=rtl] button{font-family:"Noto Kufi Arabic",Montserrat,sans-serif}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{background:linear-gradient(160deg,#081a4a,#123a8f);color:#fff;padding:28px 16px 70px}
+.top{max-width:760px;margin:auto;display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.top img{width:84px;height:84px;border-radius:50%;box-shadow:0 0 0 3px var(--gold)}
+.top h1{font-size:clamp(26px,5vw,38px);line-height:1.08;margin:0;font-weight:800}
+.top p{margin:6px 0 0;color:#d4dcf5}
+.lang{margin-inline-start:auto;display:flex;gap:6px}
+.lang button{background:transparent;color:#fff;border:1px solid #ffffff66;border-radius:20px;padding:8px 14px;min-height:40px;cursor:pointer;font-weight:700}
+.lang button[aria-pressed=true]{background:var(--gold);color:#0d1a3f;border-color:var(--gold)}
+.steps{max-width:760px;margin:18px auto 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;font-size:14px}
+.steps div{background:#ffffff14;border-radius:10px;padding:10px}
+.steps b{color:var(--gold);display:block}
+</style>
+<header>
+ <div class="top">
+  <img src="data:image/jpeg;base64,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" alt="IGC Immigration">
+  <div><h1 data-t="title">Votre demande – Agence de Tanger</h1><p data-t="intro">Remplissez ce formulaire : notre équipe étudie votre situation et vous recontacte pour fixer un rendez-vous.</p></div>
+  <div class="lang"><button type="button" id="bfr" aria-pressed="true">FR</button><button type="button" id="bar" aria-pressed="false">العربية</button></div>
+ </div>
+ <div class="steps">
+  <div><b>1</b><span data-t="s1">Formulaire</span></div>
+  <div><b>2</b><span data-t="s2">Étude de votre dossier</span></div>
+  <div><b>3</b><span data-t="s3">Rendez-vous à l'agence</span></div>
+ </div>
+</header>
+
+<style>
+main{max-width:760px;margin:-46px auto 40px;padding:0 16px}
+form{background:var(--card);border-radius:16px;padding:24px 20px;box-shadow:0 10px 30px #0b14301f}
+fieldset{border:0;padding:0;margin:0 0 22px}
+legend{font-weight:800;font-size:19px;color:var(--ink);margin-bottom:12px;padding-bottom:6px;border-bottom:3px solid var(--gold)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px 16px}
+label{display:block;font-weight:700;font-size:14px;margin-bottom:5px}
+label i{color:#c0392b;font-style:normal}
+input,select{width:100%;font:inherit;font-size:16px;padding:11px 12px;min-height:46px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+input:focus,select:focus{outline:3px solid var(--gold);outline-offset:1px;border-color:var(--navy)}
+.radio{display:flex;gap:10px;flex-wrap:wrap}
+.radio label{display:flex;align-items:center;gap:8px;font-weight:500;border:1.5px solid var(--line);border-radius:10px;padding:10px 14px;min-height:46px;cursor:pointer;margin:0}
+.radio input{width:auto;min-height:0}
+.hide{display:none}
+.note{font-size:13px;color:var(--mute);margin:6px 0 0}
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--mute)}
+.consent input{width:22px;height:22px;min-height:0;margin-top:2px;flex:none}
+.err{color:#c0392b;font-size:14px;font-weight:700;min-height:20px}
+.send{width:100%;background:var(--navy);color:#fff;border:0;border-radius:12px;padding:15px;font-weight:800;font-size:17px;min-height:52px;cursor:pointer;margin-top:8px}
+.send:hover{background:#123a8f}
+</style>
+<main>
+<form id="f" novalidate>
+ <fieldset><legend data-t="l1">Vos coordonnées</legend><div class="grid">
+  <div><label for="nom"><span data-t="nom">Nom complet</span> <i>*</i></label><input id="nom" required autocomplete="name"></div>
+  <div><label for="tel"><span data-t="tel">Numéro de téléphone (WhatsApp)</span> <i>*</i></label><input id="tel" type="tel" required autocomplete="tel" placeholder="06 / 07 ..."></div>
+  <div><label for="mail" data-t="mail">Adresse email</label><input id="mail" type="email" autocomplete="email"></div>
+  <div><label for="ville"><span data-t="ville">Ville de résidence</span> <i>*</i></label><select id="ville" required></select></div>
+  <div id="villeAutreW" class="hide"><label for="villeAutre" data-t="villeAutre">Précisez la ville</label><input id="villeAutre"></div>
+ </div></fieldset>
+
+ <fieldset><legend data-t="l2">Votre projet</legend><div class="grid">
+  <div><label for="pays"><span data-t="pays">Quel pays souhaitez-vous visiter ?</span> <i>*</i></label><select id="pays" required></select></div>
+  <div id="paysAutreW" class="hide"><label for="paysAutre" data-t="paysAutre">Entrez le nom du pays</label><input id="paysAutre"></div>
+  <div><label for="motif"><span data-t="motif">Objectif du voyage</span> <i>*</i></label><select id="motif" required></select></div>
+  <div><label data-t="aDate">Avez-vous une date de voyage ? <i>*</i></label><div class="radio" id="aDate"></div></div>
+  <div id="dateW" class="hide"><label for="date" data-t="date">Date de voyage prévue</label><input id="date" type="date"></div>
+  <div><label for="budget"><span data-t="budget">Budget prévu pour le voyage</span> <i>*</i></label><select id="budget" required></select></div>
+ </div></fieldset>
+
+ <fieldset><legend data-t="l3">Votre situation</legend><div class="grid">
+  <div><label for="situ"><span data-t="situ">Situation professionnelle</span> <i>*</i></label><select id="situ" required></select></div>
+  <div><label for="rev"><span data-t="rev">Revenu mensuel</span> <i>*</i></label><select id="rev" required></select></div>
+  <div><label data-t="banque">Avez-vous un compte bancaire ? <i>*</i></label><div class="radio" id="banque"></div></div>
+  <div id="soldeW" class="hide"><label for="solde"><span data-t="solde">Montant approximatif sur le compte</span> <i>*</i></label><select id="solde"></select></div>
+ </div></fieldset>
+
+ <fieldset><legend data-t="l4">Vos visas précédents</legend><div class="grid">
+  <div><label data-t="visa">Avez-vous déjà demandé un visa ? <i>*</i></label><div class="radio" id="visa"></div></div>
+  <div id="resW" class="hide"><label for="res"><span data-t="res">Résultat de la dernière demande</span> <i>*</i></label><select id="res"></select></div>
+  <div id="paysPrecW" class="hide"><label for="paysPrec" data-t="paysPrec">Pays du visa précédent</label><input id="paysPrec"></div>
+ </div></fieldset>
+
+ <fieldset><legend data-t="l5">Rendez-vous</legend><div class="grid">
+  <div><label for="mode"><span data-t="mode">Comment préférez-vous être accompagné ?</span> <i>*</i></label><select id="mode" required></select></div>
+  <div><label for="dispo" data-t="dispo">Vos disponibilités</label><select id="dispo"></select></div>
+  <div><label for="source"><span data-t="source">Comment nous avez-vous connus ?</span> <i>*</i></label><select id="source" required></select></div>
+ </div>
+ <p class="note" data-t="horaires">Agence de Tanger : Résidence Nice Center, mezzanine, local M3 – 7, Rue Ach. H. Abdelaziz Douair, Lot. Dorella LT36. Lundi–jeudi 10h30–18h30 · vendredi 15h00–20h30 · samedi 10h30–14h30.</p>
+ </fieldset>
+
+ <label class="consent"><input type="checkbox" id="ok"><span data-t="consent">J'accepte qu'IGC Immigration utilise ces informations uniquement pour étudier ma demande et me recontacter (loi 09-08). Je comprends que la décision du visa appartient aux autorités compétentes et qu'aucun résultat n'est garanti.</span></label>
+ <p class="err" id="err" role="alert"></p>
+ <button class="send" type="submit" data-t="envoyer">Envoyer ma demande sur WhatsApp</button>
+ <p class="note" data-t="apres">Votre application WhatsApp s'ouvre avec votre demande déjà rédigée : il ne reste qu'à appuyer sur « Envoyer ».</p>
+</form>
+</main>
+
+<style>
+.done{max-width:760px;margin:-46px auto 40px;padding:0 16px}
+.done div{background:var(--card);border-radius:16px;padding:28px 20px;text-align:center;box-shadow:0 10px 30px #0b14301f}
+.done h2{margin:0 0 8px;font-size:26px}
+.done a{display:inline-block;background:#1fa855;color:#fff;text-decoration:none;font-weight:800;border-radius:12px;padding:14px 22px;margin:14px 6px 0}
+.done button{background:transparent;border:1.5px solid var(--line);color:var(--ink);border-radius:12px;padding:13px 20px;font:inherit;font-weight:700;margin:14px 6px 0;cursor:pointer}
+.done pre{text-align:start;white-space:pre-wrap;background:var(--bg);border-radius:10px;padding:12px;font-size:14px}
+footer{text-align:center;color:var(--mute);font-size:13px;padding:0 16px 30px}
+</style>
+<section class="done hide" id="done"><div>
+ <h2 data-t="merci">Merci, votre demande est prête</h2>
+ <p data-t="merci2">Si WhatsApp ne s'est pas ouvert, appuyez sur le bouton ci-dessous ou copiez le texte et envoyez-le au 07 08 26 01 65.</p>
+ <a id="wa" href="#" target="_blank" rel="noopener" data-t="ouvrir">Ouvrir WhatsApp</a><button type="button" id="copy" data-t="copier">Copier le texte</button>
+ <pre id="recap"></pre>
+</div></section>
+<style>
+.contact{max-width:760px;margin:0 auto 30px;padding:0 16px}
+.contact>div{background:var(--card);border-radius:16px;padding:22px 20px;box-shadow:0 10px 30px #0b14301f}
+.contact h2{margin:0 0 14px;font-size:21px;padding-bottom:6px;border-bottom:3px solid var(--gold);display:inline-block}
+.cg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:10px}
+.cg a{display:flex;align-items:center;gap:12px;padding:12px 14px;min-height:56px;border:1.5px solid var(--line);border-radius:12px;color:var(--ink);text-decoration:none;font-weight:700;font-size:15px}
+.cg a:hover{border-color:var(--gold)}
+.cg small{display:block;font-weight:500;color:var(--mute);font-size:13px}
+.ic{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;flex:none;color:#fff}
+.ic svg{width:19px;height:19px;fill:currentColor}
+</style>
+<section class="contact"><div>
+ <h2 data-t="contactT">Nous contacter</h2>
+ <div class="cg">
+  <a href="https://wa.me/212708260165" target="_blank" rel="noopener"><span class="ic" style="background:#1fa855"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg></span><span>WhatsApp<small>07 08 26 01 65</small></span></a>
+  <a href="tel:+212708260165"><span class="ic" style="background:#0d2a6e"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg></span><span data-t="appel">Appeler<small>+212 708 260 165</small></span></a>
+  <a href="https://maps.app.goo.gl/pzhS4ZQibTNKepTa6" target="_blank" rel="noopener"><span class="ic" style="background:#c0392b"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg></span><span data-t="loc">Notre agence à Tanger<small>Résidence Nice Center – itinéraire</small></span></a>
+  <a href="https://www.facebook.com/profile.php?id=61597568815746" target="_blank" rel="noopener"><span class="ic" style="background:#1877f2"><svg viewBox="0 0 24 24"><path d="M14 8V6.5c0-.7.2-1.2 1.2-1.2H17V2.1A24 24 0 0 0 14.4 2C11.9 2 10 3.5 10 6.3V8H7.3v3.6H10V22h4V11.6h2.8L17.3 8z"/></svg></span><span>Facebook<small>IGC Immigration Tanger</small></span></a>
+  <a href="https://www.instagram.com/tangerigcimm/" target="_blank" rel="noopener"><span class="ic" style="background:#d62976"><svg viewBox="0 0 24 24"><path d="M12 7.3a4.7 4.7 0 1 0 0 9.4 4.7 4.7 0 0 0 0-9.4zm0 7.7a3 3 0 1 1 0-6 3 3 0 0 1 0 6zM17 5.8a1.1 1.1 0 1 0 0 2.2 1.1 1.1 0 0 0 0-2.2zM21.9 8c-.1-1.6-.4-3-1.6-4.2C19.1 2.6 17.6 2.2 16 2.1H8c-1.6.1-3 .5-4.2 1.7S2.2 6.4 2.1 8v8c.1 1.6.5 3 1.7 4.2S6.4 21.8 8 21.9h8c1.6-.1 3-.5 4.2-1.7s1.6-2.6 1.7-4.2zm-2.1 9.6a3.3 3.3 0 0 1-1.8 1.8c-1.3.5-4.3.4-5.7.4s-4.4.1-5.7-.4a3.3 3.3 0 0 1-1.8-1.8C4.3 16.3 4.4 13.4 4.4 12s-.1-4.4.4-5.7A3.3 3.3 0 0 1 6.6 4.5C7.9 4 10.9 4.1 12.3 4.1s4.4-.1 5.7.4a3.3 3.3 0 0 1 1.8 1.8c.5 1.3.4 4.3.4 5.7s.1 4.4-.4 5.6z"/></svg></span><span>Instagram<small>@tangerigcimm</small></span></a>
+  <a href="https://www.tiktok.com/@igcimmigrationtanger" target="_blank" rel="noopener"><span class="ic" style="background:#111"><svg viewBox="0 0 24 24"><path d="M16.6 2h-3.3v13.4a2.9 2.9 0 1 1-2-2.8V9.3a6.2 6.2 0 1 0 5.3 6.1V8.6a7.4 7.4 0 0 0 4.3 1.4V6.7a4.3 4.3 0 0 1-4.3-4.7z"/></svg></span><span>TikTok<small>@igcimmigrationtanger</small></span></a>
+ </div>
+</div></section>
+<footer><span data-t="foot">IGC Immigration · Agences : Casablanca · Agadir · Tanger</span></footer>
+
+<script>
+{
+const WA="212708260165";
+const O={
+ ville:[["Tanger","طنجة"],["Tétouan","تطوان"],["Ksar Sghir","القصر الصغير"],["Ksar El Kébir","القصر الكبير"],["Larache","العرائش"],["Kénitra","القنيطرة"],["Nador","الناظور"],["Al Hoceïma","الحسيمة"],["Autre ville","مدينة أخرى"]],
+ pays:[["France","فرنسا"],["Espagne","إسبانيا"],["Italie","إيطاليا"],["Belgique","بلجيكا"],["Allemagne","ألمانيا"],["Pays-Bas","هولندا"],["Portugal","البرتغال"],["Canada","كندا"],["États-Unis (USA)","الولايات المتحدة"],["Royaume-Uni (UK)","المملكة المتحدة"],["Autre pays","بلد آخر"]],
+ motif:[["Tourisme","سياحة"],["Affaires / professionnel","أعمال / مهني"],["Études","دراسة"],["Visite familiale","زيارة عائلية"],["Traitement médical","علاج طبي"]],
+ budget:[["Moins de 5 000 MAD","أقل من 5000 درهم"],["5 000 – 15 000 MAD","5000 – 15000 درهم"],["Plus de 15 000 MAD","أكثر من 15000 درهم"]],
+ situ:[["Employé(e)","موظف(ة)"],["Indépendant(e) / commerçant(e)","مستقل(ة) / تاجر"],["Chef d'entreprise","صاحب(ة) شركة"],["Étudiant(e)","طالب(ة)"],["Retraité(e)","متقاعد(ة)"],["Sans emploi","بدون عمل"]],
+ rev:[["Moins de 3 000 MAD","أقل من 3000 درهم"],["3 000 – 8 000 MAD","3000 – 8000 درهم"],["Plus de 8 000 MAD","أكثر من 8000 درهم"]],
+ solde:[["Moins de 20 000 MAD","أقل من 20000 درهم"],["20 000 – 50 000 MAD","20000 – 50000 درهم"],["Plus de 50 000 MAD","أكثر من 50000 درهم"]],
+ res:[["Accepté","مقبول"],["Refusé","مرفوض"]],
+ mode:[["Rendez-vous à l'agence de Tanger","موعد في وكالة طنجة"],["Accompagnement à distance","مرافقة عن بعد"]],
+ dispo:[["Matin","الصباح"],["Après-midi","بعد الزوال"],["Samedi","السبت"],["Peu importe","لا يهم"]],
+ source:[["Facebook","فيسبوك"],["Instagram","إنستغرام"],["TikTok","تيك توك"],["Google / Google Maps","غوغل"],["Bouche à oreille","عن طريق معارف"],["Déjà client IGC","زبون سابق"],["Autre","أخرى"]],
+ yn:[["Oui","نعم"],["Non","لا"]]
+};
+const T={
+ title:"طلبكم – وكالة طنجة",intro:"املؤوا هذه الاستمارة: فريقنا يدرس وضعيتكم ويتصل بكم لتحديد موعد.",s1:"الاستمارة",s2:"دراسة ملفكم",s3:"موعد في الوكالة",
+ l1:"معلوماتكم",nom:"الاسم الكامل",tel:"رقم الهاتف (واتساب)",mail:"البريد الإلكتروني",ville:"مدينة الإقامة",villeAutre:"حددوا المدينة",
+ l2:"مشروعكم",pays:"أي بلد تريدون زيارته؟",paysAutre:"اكتبوا اسم البلد",motif:"هدف السفر",aDate:"هل لديكم تاريخ سفر؟",date:"تاريخ السفر المتوقع",budget:"الميزانية المتوقعة للسفر",
+ l3:"وضعيتكم",situ:"الوضعية المهنية",rev:"الدخل الشهري",banque:"هل لديكم حساب بنكي؟",solde:"المبلغ التقريبي في الحساب",
+ l4:"التأشيرات السابقة",visa:"هل سبق أن طلبتم تأشيرة؟",res:"نتيجة آخر طلب",paysPrec:"بلد التأشيرة السابقة",
+ l5:"الموعد",mode:"كيف تفضلون المرافقة؟",dispo:"أوقات توفركم",source:"كيف تعرفتم علينا؟",
+ horaires:"وكالة طنجة: إقامة نيس سنتر، الميزانين، محل M3 – 7، زنقة الشهيد عبد العزيز الدويري، تجزئة دوريلا LT36. الاثنين–الخميس 10:30–18:30 · الجمعة 15:00–20:30 · السبت 10:30–14:30.",
+ consent:"أوافق على أن تستعمل IGC Immigration هذه المعلومات فقط لدراسة طلبي والتواصل معي (القانون 09-08). وأعلم أن قرار التأشيرة يعود للسلطات المختصة وأنه لا توجد أي نتيجة مضمونة.",
+ envoyer:"إرسال طلبي عبر واتساب",apres:"سيفتح تطبيق واتساب وطلبكم مكتوب مسبقاً: ما عليكم سوى الضغط على «إرسال».",
+ merci:"شكراً، طلبكم جاهز",merci2:"إذا لم يفتح واتساب، اضغطوا على الزر أسفله أو انسخوا النص وأرسلوه إلى 0708260165.",ouvrir:"فتح واتساب",copier:"نسخ النص",
+ contactT:"تواصلوا معنا",appel:"اتصال<small>+212 708 260 165</small>",loc:"وكالتنا في طنجة<small>إقامة نيس سنتر – الاتجاهات</small>",foot:"IGC Immigration · وكالاتنا: الدار البيضاء · أكادير · طنجة"
+};
+const FR={};document.querySelectorAll("[data-t]").forEach(e=>FR[e.dataset.t]=e.innerHTML);
+let L=0;const $=id=>document.getElementById(id);
+const choose=["-- Choisir --","-- اختر --"];
+function fill(){
+ for(const k of ["ville","pays","motif","budget","situ","rev","solde","res","mode","dispo","source"]){const s=$(k),v=s.value;s.innerHTML=`<option value="">${choose[L]}</option>`+O[k].map((o,i)=>`<option value="${i}">${o[L]}</option>`).join("");s.value=v}
+ for(const k of ["aDate","banque","visa"]){const box=$(k),cur=box.querySelector("input:checked")?.value;box.innerHTML=O.yn.map((o,i)=>`<label><input type="radio" name="${k}" value="${i}" ${cur==i?"checked":""}> ${o[L]}</label>`).join("")}
+}
+function lang(l){L=l;document.documentElement.lang=l?"ar":"fr";document.documentElement.dir=l?"rtl":"ltr";
+ document.querySelectorAll("[data-t]").forEach(e=>{const k=e.dataset.t;e.innerHTML=l&&T[k]?T[k]+(FR[k].includes("<i>")?" <i>*</i>":""):FR[k]});
+ $("bfr").setAttribute("aria-pressed",!l);$("bar").setAttribute("aria-pressed",!!l);fill();sync()}
+const radio=n=>document.querySelector(`input[name=${n}]:checked`)?.value;
+const show=(id,on)=>$(id).classList.toggle("hide",!on);
+function sync(){show("villeAutreW",$("ville").value=="8");show("paysAutreW",$("pays").value=="10");show("dateW",radio("aDate")=="0");show("soldeW",radio("banque")=="0");show("resW",radio("visa")=="0");show("paysPrecW",radio("visa")=="0")}
+$("f").addEventListener("change",sync);$("bfr").onclick=()=>lang(0);$("bar").onclick=()=>lang(1);
+const val=k=>{const v=$(k).value;return v===""?"":O[k][+v][0]};
+const yn=n=>radio(n)==null?"":O.yn[+radio(n)][0];
+$("f").addEventListener("submit",e=>{e.preventDefault();
+ const miss=[];
+ if(!$("nom").value.trim())miss.push("nom");if($("tel").value.replace(/\D/g,"").length<9)miss.push("tel");
+ for(const k of ["ville","pays","motif","budget","situ","rev","mode","source"])if(!$(k).value)miss.push(k);
+ for(const n of ["aDate","banque","visa"])if(radio(n)==null)miss.push(n);
+ if(radio("banque")=="0"&&!$("solde").value)miss.push("solde");if(radio("visa")=="0"&&!$("res").value)miss.push("res");
+ if(miss.length){$("err").textContent=L?"يرجى ملء الخانات الإجبارية (*).":"Merci de remplir les champs obligatoires (*).";$(miss[0]).scrollIntoView({block:"center"});$(miss[0]).querySelector?.("input")?.focus?.()||$(miss[0]).focus?.();return}
+ if(!$("ok").checked){$("err").textContent=L?"يرجى الموافقة على استعمال معلوماتكم.":"Merci d'accepter l'utilisation de vos informations.";return}
+ $("err").textContent="";
+ const ville=$("ville").value=="8"?$("villeAutre").value||"Autre":val("ville");
+ const pays=$("pays").value=="10"?$("paysAutre").value||"Autre":val("pays");
+ const lines=["*Nouvelle demande – IGC Immigration Tanger*","",
+  "Nom : "+$("nom").value.trim(),"Téléphone : "+$("tel").value.trim(),$("mail").value?"Email : "+$("mail").value.trim():"","Ville : "+ville,"",
+  "Pays : "+pays,"Motif : "+val("motif"),"Date de voyage : "+(radio("aDate")=="0"?($("date").value||"Oui"):"Non"),"Budget voyage : "+val("budget"),"",
+  "Situation : "+val("situ"),"Revenu mensuel : "+val("rev"),"Compte bancaire : "+yn("banque")+(radio("banque")=="0"?" ("+val("solde")+")":""),"",
+  "Visa déjà demandé : "+yn("visa")+(radio("visa")=="0"?" – "+val("res")+($("paysPrec").value?" ("+$("paysPrec").value.trim()+")":""):""),"",
+  "Accompagnement : "+val("mode"),$("dispo").value?"Disponibilités : "+val("dispo"):"","Source : "+val("source"),"Langue du formulaire : "+(L?"arabe":"français")
+ ].filter((x,i,a)=>x!==""||a[i-1]!=="");
+ const txt=lines.join("\n");$("recap").textContent=txt;
+ const url="https://wa.me/"+WA+"?text="+encodeURIComponent(txt);$("wa").href=url;
+ $("f").parentElement.classList.add("hide");show("done",1);window.scrollTo(0,0);
+ try{window.open(url,"_blank")}catch(_){}
+});
+$("copy").onclick=async()=>{try{await navigator.clipboard.writeText($("recap").textContent);$("copy").textContent=L?"تم النسخ":"Texte copié"}catch(_){$("copy").textContent=L?"انسخوا النص يدوياً":"Sélectionnez le texte pour le copier"}};
+fill();
+}
+</script>
+</body>
+</html>
